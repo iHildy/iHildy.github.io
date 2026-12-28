@@ -10,16 +10,15 @@ const sideProjects = [
   },
   {
     name: "Google Jules Task Queue",
-    description: "An overengineered, task queue for Google Jules power users (AI async coding agent).",
+    description: "An overengineered task queue for Google Jules power users (AI async coding agent).",
     techStack: ["Next.js", "Tailwind CSS", "TypeScript", "Prisma", "tRPC", "GitHub API"],
     githubUrl: "https://github.com/iHildy/jules-task-queue/tree/main",
-    liveUrl: "https://jules.hildy.io",
     period: "2025",
     isPrivate: false
   },
   {
     name: "Google Jules Workflow CLI",
-    description: "A CLI tool to make working with Google Jules easier with Linear and Github - published on npm.",
+    description: "A CLI tool to make working with Google Jules easier with Linear and GitHub - published on npm.",
     techStack: ["Node.js", "TypeScript", "npm", "Linear API", "GitHub API"],
     githubUrl: "https://github.com/iHildy/google-jules-workflow",
     liveUrl: "https://www.npmjs.com/package/@ihildy/google-jules-workflow",
@@ -40,7 +39,7 @@ const sideProjects = [
     description: "Android emulator + REST API for automating the Chirp Access app for home automation.",
     techStack: ["TypeScript", "REST", "Docker"],
     githubUrl: "https://github.com/iHildy/chirp-automation",
-    liveUrl: "https://x.com/ianhildy/status/2003212140631761270?s=20",
+    liveUrl: "https://x.com/ihildy/status/2003212140631761270",
     period: "2025",
     isPrivate: false
   },

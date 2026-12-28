@@ -12,20 +12,20 @@ export default function Hero() {
 
         <p className="text-base text-gray-900 dark:text-gray-100">
           Welcome to my corner of the internet. I&apos;m a software engineer and
-          entrepreneur based in San Francisco. I&apos;m a perfectionist turned interface and tool developer, that loves to make pixel perfect UIs and automations to make lives easier.
+          entrepreneur based in San Francisco. I&apos;m a perfectionist turned interface and tool developer who loves to make pixel-perfect UIs and automations to make lives easier.
         </p>
         <div className="flex flex-row gap-3">
           <Link className="hover:bg-gray-100 dark:hover:bg-gray-800 transition-all duration-200 p-1 rounded-lg text-black dark:text-white" href="mailto:hello@hildy.io" aria-label="Email Ian">
             <FaEnvelope className="w-6 h-6" aria-hidden="true" />
           </Link>
-          <Link className="hover:bg-gray-100 dark:hover:bg-gray-800 transition-all duration-200 p-1 rounded-lg text-black dark:text-white" target="_blank" href="https://github.com/ihildy">
-            <FaGithub className="w-6 h-6" />
+          <Link className="hover:bg-gray-100 dark:hover:bg-gray-800 transition-all duration-200 p-1 rounded-lg text-black dark:text-white" target="_blank" href="https://github.com/ihildy" aria-label="GitHub">
+            <FaGithub className="w-6 h-6" aria-hidden="true" />
           </Link>
-          <Link className="hover:bg-gray-100 dark:hover:bg-gray-800 transition-all duration-200 p-1 rounded-lg text-black dark:text-white" target="_blank" href="https://www.linkedin.com/in/ian-hildebrand/">
-            <FaLinkedin className="w-6 h-6" />
+          <Link className="hover:bg-gray-100 dark:hover:bg-gray-800 transition-all duration-200 p-1 rounded-lg text-black dark:text-white" target="_blank" href="https://www.linkedin.com/in/ian-hildebrand/" aria-label="LinkedIn">
+            <FaLinkedin className="w-6 h-6" aria-hidden="true" />
           </Link>
-          <Link className="hover:bg-gray-100 dark:hover:bg-gray-800 transition-all duration-200 p-1 rounded-lg text-black dark:text-white" target="_blank" href="https://x.com/ianhildy">
-            <FaXTwitter className="w-6 h-6" />
+          <Link className="hover:bg-gray-100 dark:hover:bg-gray-800 transition-all duration-200 p-1 rounded-lg text-black dark:text-white" target="_blank" href="https://x.com/ihildy" aria-label="X">
+            <FaXTwitter className="w-6 h-6" aria-hidden="true" />
           </Link>
           <Link
             href="/resume.pdf"

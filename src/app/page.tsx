@@ -18,7 +18,7 @@ const personSchema = {
   sameAs: [
     "https://github.com/ihildy",
     "https://www.linkedin.com/in/ian-hildebrand/",
-    "https://x.com/ianhildy",
+    "https://x.com/ihildy",
   ],
   address: {
     "@type": "PostalAddress",

@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     title: "Ian Hildebrand",
     description: "Software engineer and entrepreneur based in San Francisco. Building pixel-perfect UIs and automations to make lives easier.",
     images: ["/pfp.webp"],
-    creator: "@ianhildy",
+    creator: "@ihildy",
   },
   robots: {
     index: true,

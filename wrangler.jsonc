@@ -18,6 +18,10 @@
     {
       "pattern": "www.hildy.io",
       "custom_domain": true
+    },
+    {
+      "pattern": "dev.hildy.io",
+      "custom_domain": true
     }
   ]
 }

@@ -1,40 +1,38 @@
 import "@/styles/globals.css";
 
 import { type Metadata } from "next";
-import { ThemeProvider } from "@/app/_components/theme-provider";
-
-const siteUrl = "https://hildy.io";
+import { site, siteBio, siteUrls } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Ian Hildebrand",
-  description: "Software engineer and entrepreneur based in San Francisco. Building pixel-perfect UIs and automations to make lives easier.",
-  icons: [{ rel: "icon", url: "/favicon.ico" }],
-  metadataBase: new URL(siteUrl),
+  title: site.name,
+  description: siteBio.short,
+  icons: [{ rel: "icon", url: site.faviconPath }],
+  metadataBase: new URL(siteUrls.base),
   alternates: {
     canonical: "/",
   },
   openGraph: {
     type: "website",
-    locale: "en_US",
-    url: siteUrl,
-    siteName: "Ian Hildebrand",
-    title: "Ian Hildebrand",
-    description: "Software engineer and entrepreneur based in San Francisco. Building pixel-perfect UIs and automations to make lives easier.",
+    locale: site.locale,
+    url: siteUrls.base,
+    siteName: site.name,
+    title: site.name,
+    description: siteBio.short,
     images: [
       {
-        url: "/pfp.webp",
-        width: 400,
-        height: 400,
-        alt: "Ian Hildebrand",
+        url: site.avatar.path,
+        width: site.avatar.width,
+        height: site.avatar.height,
+        alt: site.name,
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ian Hildebrand",
-    description: "Software engineer and entrepreneur based in San Francisco. Building pixel-perfect UIs and automations to make lives easier.",
-    images: ["/pfp.webp"],
-    creator: "@ihildy",
+    title: site.name,
+    description: siteBio.short,
+    images: [site.avatar.path],
+    creator: siteUrls.twitterCreator,
   },
   robots: {
     index: true,
@@ -53,17 +51,9 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <head>
-        <link rel="preconnect" href="https://api.github.com" />
-        <link rel="preconnect" href="https://github.com" />
-        <link rel="preconnect" href="https://www.linkedin.com" />
-        <link rel="preconnect" href="https://x.com" />
-      </head>
+    <html lang="en">
       <body className="bg-white dark:bg-gray-900 transition-colors duration-200">
-        <ThemeProvider>
-          {children}
-        </ThemeProvider>
+        {children}
       </body>
     </html>
   );

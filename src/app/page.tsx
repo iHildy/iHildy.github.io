@@ -5,30 +5,9 @@ import Projects from "@/app/_components/projects";
 import OpenSourceContributions from "@/app/_components/open-source";
 import Navigation from "@/app/_components/navigation";
 import BackToTop from "@/app/_components/back-to-top";
+import { personSchema } from "@/data/site";
 
-const personSchema = {
-  "@context": "https://schema.org",
-  "@type": "Person",
-  name: "Ian Hildebrand",
-  url: "https://hildy.io",
-  image: "https://hildy.io/pfp.webp",
-  jobTitle: "Software Engineer",
-  description:
-    "Software engineer and entrepreneur based in San Francisco. Building pixel-perfect UIs and automations to make lives easier.",
-  sameAs: [
-    "https://github.com/ihildy",
-    "https://www.linkedin.com/in/ian-hildebrand/",
-    "https://x.com/ihildy",
-  ],
-  address: {
-    "@type": "PostalAddress",
-    addressLocality: "San Francisco",
-    addressRegion: "CA",
-    addressCountry: "US",
-  },
-};
-
-export default async function Home() {
+export default function Home() {
   return (
     <>
       <script

@@ -1,22 +1,12 @@
 import Image from "next/image";
-
-const education = [
-  {
-    school: "University of Texas at Dallas",
-    degree: "B.S. Information Systems & Technology",
-    period: "2023 — 2027",
-    achievements: ["GPA: 3.7", "Dean's List Fall '24 & Spring '25", "Minor in Entrepreneurship"],
-    logoSrc: "/education/utd.svg",
-    logoAlt: "University of Texas at Dallas icon",
-  },
-];
+import { education } from "@/data/site";
 
 export default function Education() {
   return (
     <div className="flex flex-col gap-4 w-full border-t border-gray-200 dark:border-gray-700 pt-4">
       <div className="flex flex-col gap-4">
-        {education.map((edu, index) => (
-          <div key={index} className="flex items-start gap-3 sm:gap-4">
+        {education.map((edu) => (
+          <div key={edu.id} className="flex items-start gap-3 sm:gap-4">
             <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-lg sm:rounded-xl overflow-hidden flex-shrink-0 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700">
               <Image
                 src={edu.logoSrc}
@@ -42,9 +32,9 @@ export default function Education() {
                 </div>
               </div>
               <div className="flex flex-wrap gap-2 mt-2">
-                {edu.achievements.map((achievement, i) => (
+                {edu.achievements.map((achievement) => (
                   <span
-                    key={i}
+                    key={achievement}
                     className="text-xs px-2 py-1 bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400 rounded-md"
                   >
                     {achievement}

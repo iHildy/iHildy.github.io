@@ -1,13 +1,12 @@
 import type { MetadataRoute } from "next";
+import { siteUrls } from "@/data/site";
 
 export default function robots(): MetadataRoute.Robots {
-  const baseUrl = "https://hildy.io";
-
   return {
     rules: {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: `${baseUrl}/sitemap.xml`,
+    sitemap: `${siteUrls.base}/sitemap.xml`,
   };
 }

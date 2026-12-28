@@ -1,4 +1,5 @@
-module.exports = {
+const config = {
+  plugins: ["prettier-plugin-tailwindcss"],
   arrowParens: "always",
   bracketSpacing: true,
   embeddedLanguageFormatting: "auto",
@@ -17,3 +18,5 @@ module.exports = {
   useTabs: false,
   vueIndentScriptAndStyle: false,
 };
+
+export default config;

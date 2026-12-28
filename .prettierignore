@@ -1,3 +1,8 @@
 node_modules
 .next
+.open-next
+.wrangler
 public
+cloudflare-env.d.ts
+next-env.d.ts
+pnpm-lock.yaml

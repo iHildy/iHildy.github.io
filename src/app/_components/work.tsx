@@ -1,74 +1,16 @@
 import Image from "next/image";
 import Link from "next/link";
-
-const workExperiences = [
-  {
-    company: "Google Labs",
-    position: "Software Engineer - LLM Applications",
-    period: "Jan 2025 — Current",
-    logoSrc: "/work/google.webp",
-    logoAlt: "Google logo",
-    description:
-      "Pushing barriers of autonomous AI coding agents alongside Google DeepMind.",
-    companyUrl: "https://jules.google/"
-  },
-  {
-    company: "GreekPoints",
-    position: "Founder and Chief Executive Officer",
-    period: "Mar 2024 — Sep 2025",
-    logoSrc: "/work/greekpoints.webp",
-    logoAlt: "GreekPoints logo",
-    description: "Helping frats & sororities raise more money for philanthropy on a modern donation platform. $25k+ processed in its first semester.",
-    companyUrl: "https://greekpoints.org/"
-  },
-  {
-    company: "Linear Consulting",
-    position: "Founder and Chief Executive Officer",
-    period: "Sep 2020 — Apr 2024",
-    logoSrc: "/work/linear.webp",
-    logoAlt: "Linear logo",
-    description: "Getting startups off the ground with logos, websites, marketing, taxes, etc. 700+ clients that generated over $10M in revenue. Personally developing ecommerce stores, dashboards, email marketing, and more.",
-    companyUrl: "https://linear.hildy.io/"
-  },
-  {
-    company: "H-E-B Digital",
-    position: "Design Technologist Intern",
-    period: "Jun 2023 — Aug 2023",
-    logoSrc: "/work/heb.webp",
-    logoAlt: "H-E-B Digital logo",
-    description: "The 5th largest private company by revenue. Built an AI-enabled way of making grocery pickup orders easier.",
-    companyUrl: "https://careers.heb.com/digital"
-  },
-  {
-    company: "TC Detail & Power Washing",
-    position: "Founder and Chief Executive Officer",
-    period: "Apr 2022 — Aug 2023",
-    logoSrc: "/work/tcdetail.webp",
-    logoAlt: "TC Detail & Power Washing logo",
-    description: "Scaled from just the cars on my street to a mobile detailing business across Austin with 5 stars and 10 employees.",
-    companyUrl: "https://tcdetail.net/"
-  },
-  {
-    company: "H-E-B Digital",
-    position: "Software Engineer Intern",
-    period: "May 2022 — Jul 2022",
-    logoSrc: "/work/heb.webp",
-    logoAlt: "H-E-B Digital logo",
-    description: "Utilized geospatial analytics to determine new markets for expansion, analyze customer behavior, and improve customer growth.",
-    companyUrl: "https://careers.heb.com/digital"
-  }
-];
+import { workExperiences } from "@/data/site";
 
 export default function Work() {
   return (
     <div className="flex flex-col gap-4 w-full border-t border-gray-200 dark:border-gray-700 pt-4">
-      {/* <div className="flex items-center gap-3">
-        <h2 className="text-xl sm:text-2xl font-bold text-black dark:text-white">Work</h2>
-      </div> */}
-
       <div className="flex flex-col gap-4">
-        {workExperiences.map((experience, index) => (
-          <div key={index} className="flex items-start gap-3 sm:gap-4 group">
+        {workExperiences.map((experience) => (
+          <div
+            key={experience.id}
+            className="flex items-start gap-3 sm:gap-4 group"
+          >
             <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-lg sm:rounded-xl overflow-hidden flex-shrink-0 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700">
               <Image
                 src={experience.logoSrc}

@@ -3,7 +3,7 @@ import "@/styles/globals.css";
 import { type Metadata } from "next";
 import { ThemeProvider } from "@/app/_components/theme-provider";
 
-const siteUrl = "https://ihildy.com";
+const siteUrl = "https://hildy.io";
 
 export const metadata: Metadata = {
   title: "Ian Hildebrand",

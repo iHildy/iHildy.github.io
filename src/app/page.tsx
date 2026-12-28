@@ -10,8 +10,8 @@ const personSchema = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: "Ian Hildebrand",
-  url: "https://ihildy.com",
-  image: "https://ihildy.com/pfp.webp",
+  url: "https://hildy.io",
+  image: "https://hildy.io/pfp.webp",
   jobTitle: "Software Engineer",
   description:
     "Software engineer and entrepreneur based in San Francisco. Building pixel-perfect UIs and automations to make lives easier.",

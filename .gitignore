@@ -44,3 +44,9 @@ yarn-error.log*
 
 # idea files
 .idea
+
+# cloudflare / opennext
+.open-next/
+.wrangler/
+.dev.vars*
+cloudflare-env.d.ts

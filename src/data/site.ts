@@ -84,7 +84,7 @@ export const workExperiences: readonly [WorkExperience, ...WorkExperience[]] = [
     id: "google-labs-swe",
     company: "Google Labs",
     position: "Software Engineer - LLM Applications",
-    period: "Jan 2025 — Current",
+    period: "Jan 2026 — Current",
     logoSrc: "/work/google.webp",
     logoAlt: "Google logo",
     description:

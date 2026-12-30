@@ -331,16 +331,6 @@ export const redirects: readonly SiteRedirect[] = [
     permanent: true,
   },
   {
-    source: "/tips",
-    destination: "https://tips.hildy.dev/",
-    permanent: true,
-  },
-  {
-    source: "/tip",
-    destination: "https://tips.hildy.dev/",
-    permanent: true,
-  },
-  {
     source: "/cartshare",
     destination:
       "https://docs.google.com/presentation/d/1EvO22ty_rolJJXQ3be7ZEVKRZngqT_qsnp7WMt7Sdio/edit?usp=sharing",
